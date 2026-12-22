@@ -1,2 +1,2 @@
 # AI_Internship_RNS
-All Days Submitted here Of RNS program 
+That's the git Repo for AI-Internship Practical's Done By Harish
